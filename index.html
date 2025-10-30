@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loginPage" class="container">
+    <h1>Login</h1>
+    <input type="text" id="username" placeholder="Username" class="input-field" />
+    <input type="password" id="password" placeholder="Password" class="input-field" />
+    <button class="btn" onclick="login()">Login</button>
+    <p id="error-message" style="color: red; text-align: center;"></p>
+</div>
+
+<div id="examListPage" class="container" style="display: none;">
+    <h1>Available Exams</h1>
+    <ul id="examList" class="exam-list"></ul>
+</div>
+
+<div id="examPage" class="container" style="display: none;">
+    <h1 id="OnlineExam"></h1>
+    <div id="questions"></div>
+    <button class="btn" onclick="submitExam()">Submit Exam</button>
+</div>
+
+<script src="examSystem.js"></script>
+</body>
+</html>
