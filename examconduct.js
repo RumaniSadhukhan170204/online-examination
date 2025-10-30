@@ -38,19 +38,7 @@ function login() {
     }
 }
 
-function showExamList() {
-    document.getElementById("loginPage").style.display = "none";
-    document.getElementById("examListPage").style.display = "block";
 
-    const examListElement = document.getElementById("examList");
-    examListElement.innerHTML = "";
-    exams.forEach(exam => {
-        const li = document.createElement("li");
-        li.textContent = exam.name;
-        li.onclick = () => startExam(exam);
-        examListElement.appendChild(li);
-    });
-}
 
 function startExam(exam) {
     currentExam = exam;
